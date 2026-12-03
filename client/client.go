@@ -9,7 +9,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xmidt-org/rbus-go"
+	"github.com/rdkcentral/rbus-go"
 )
 
 var (

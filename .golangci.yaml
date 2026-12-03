@@ -63,7 +63,7 @@ formatters:
       sections:
         - standard
         - default
-        - prefix(github.com/xmidt-org/rbus-go)
+        - prefix(github.com/rdkcentral/rbus-go)
   exclusions:
     generated: lax
     paths:
