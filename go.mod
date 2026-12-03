@@ -1,4 +1,4 @@
-module github.com/xmidt-org/rbus-go
+module github.com/rdkcentral/rbus-go
 
 go 1.22
 

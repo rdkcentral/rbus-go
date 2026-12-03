@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/xmidt-org/rbus-go"
-	"github.com/xmidt-org/rbus-go/client"
+	"github.com/rdkcentral/rbus-go"
+	"github.com/rdkcentral/rbus-go/client"
 )
 
 func run(args []string) error {
